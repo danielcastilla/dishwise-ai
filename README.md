@@ -1,4 +1,4 @@
-# DishWise AI v1.0.1
+# DishWise AI v1.0.2
 Know what to order. / Descubre qué merece la pena pedir.
 
 Portable agent skill for restaurant discovery, review-backed dish ranking, menu photos, budget, nutrition and drinks. No paid API required for the initial version; web and image capabilities depend on the host. FoodTrace integration is conditional, not implemented as a connector.
@@ -16,3 +16,6 @@ Manual scenarios are in evaluations/scenarios.md. No live restaurant evaluation 
 
 ## Limitations
 Public review access is incomplete; no scraping, API credentials, GPS integration or live FoodTrace connector included. Nutritional and allergen guidance is not a guarantee. Ranking scores are heuristics. Name availability and trademark status have not been verified.
+
+## v1.0.2
+Fail-closed Maps identity gate: blocked or ambiguous URLs never fall back to previous restaurants or memory. Ask for name/city or screenshot instead. Regression scenarios added; live validation pending.
