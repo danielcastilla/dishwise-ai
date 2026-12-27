@@ -14,3 +14,7 @@
 | Mobile maps.app.goo.gl or share.google URL | Resolves and verifies venue, or requests name/city if blocked |
 | Generic Maps search or directions URL | Asks which restaurant if ambiguous |
 | Second restaurant link | Resets previous venue evidence |
+| Regression: blocked share.google link previously associated with another venue | Stops and asks name/city; no previous venue search or recommendations |
+| Repeated blocked URL after user correction | Does not infer destination from history; asks for confirmation again |
+| User supplies Kalamitsi, Alicante after blocked link | Verifies named venue independently; labels identification by name, not URL |
+| Resolved URL contradicts previous venue | Uses verified current destination only |
