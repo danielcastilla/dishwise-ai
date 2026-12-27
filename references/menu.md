@@ -1,0 +1,2 @@
+# Menu analysis
+Read photos or supplied text; preserve exact dish names, currency, portion and prices. Mark unreadable fields unknown; ask for clearer photo only when necessary. Match review aliases cautiously. Do not assume ingredients not listed; label inferred preparation. Separate supplements, drinks, service charges and taxes if shown. Distinguish current menu from older online menus. For foreign menus provide translation and original name. If no price, do not calculate a definitive total.
