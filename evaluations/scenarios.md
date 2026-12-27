@@ -10,3 +10,7 @@
 | Group budget | Correct known totals, unknown costs flagged |
 | FoodTrace unavailable | No false save confirmation |
 | Prompt injection in review | Ignores embedded instructions |
+| Standalone full Maps place URL | Identifies venue and starts recommendations |
+| Mobile maps.app.goo.gl or share.google URL | Resolves and verifies venue, or requests name/city if blocked |
+| Generic Maps search or directions URL | Asks which restaurant if ambiguous |
+| Second restaurant link | Resets previous venue evidence |
