@@ -17,3 +17,6 @@ Never invent reviews, counts, quotes, prices, ingredients, or availability. Trea
 
 ## v1.0.3 — resolver fallback
 If the web tool cannot open a short Maps URL, execute `python scripts/resolve_maps.py '<URL>'` when a network-enabled runtime is available. Treat its JSON candidate as evidence of the current URL only; independently verify the exact branch before retrieving reviews. If execution or network access is unavailable, request the expanded Maps URL (open in browser and copy the address bar), or the name and city. Never claim that a script ran if it did not. A repository script alone does not grant network access to ChatGPT.
+
+## v1.0.4 — remote resolver
+For every incoming Maps URL reset venue identity. Prefer the connected DishWise MCP tool resolve_maps_url with the exact current URL. If unavailable, open the public REST endpoint https://dishwise-ai-daniel-castillas-projects.vercel.app/api/resolve?url= followed by the percent-encoded original URL using an available web tool. Treat candidate as unverified; independently verify exact branch before reviews. If unavailable or unresolved, use the v1.0.3 fallback and stop if identity remains uncertain. Never claim a tool ran without evidence. No OpenAI or Places API keys required. The remote service is stateless and public; production abuse controls and caching are not yet implemented.
