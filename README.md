@@ -19,3 +19,6 @@ Public review access is incomplete; no scraping, API credentials, GPS integratio
 
 ## v1.0.2
 Fail-closed Maps identity gate: blocked or ambiguous URLs never fall back to previous restaurants or memory. Ask for name/city or screenshot instead. Regression scenarios added; live validation pending.
+
+## v1.0.4 — remote resolver
+For every incoming Maps URL reset venue identity. Prefer the connected DishWise MCP tool resolve_maps_url with the exact current URL. If unavailable, open the public REST endpoint https://dishwise-ai-daniel-castillas-projects.vercel.app/api/resolve?url= followed by the percent-encoded original URL using an available web tool. Treat candidate as unverified; independently verify exact branch before reviews. If unavailable or unresolved, use the v1.0.3 fallback and stop if identity remains uncertain. Never claim a tool ran without evidence. No OpenAI or Places API keys required. The remote service is stateless and public; production abuse controls and caching are not yet implemented.
